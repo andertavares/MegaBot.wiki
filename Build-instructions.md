@@ -2,10 +2,10 @@
 - Windows 7 (these instructions were tested on Win7 64 bits - but might work on posterior versions. Won't work on WinXP because VS2012 cannot be installed there)
 - StarCraft patched to 1.16.1
 - BWAPI 3.7.4 (instalation instructions below)
-- Visual C++2008 with SP 1 (dowload link: http://download.microsoft.com/download/E/8/E/E8EEB394-7F42-4963-A2D8-29559B738298/VS2008ExpressWithSP1ENUX1504728.iso)
-- Visual C++2010 (download link: http://download.microsoft.com/download/1/D/9/1D9A6C0E-FC89-43EE-9658-B9F0E3A76983/vc_web.exe)
-- Visual Studio 2012 (download link: https://www.microsoft.com/en-us/download/details.aspx?id=34673)
-- Boost 1.60.0 (installation instructions below)
+- Visual C++2008 with SP 1 
+- Visual C++2010 
+- Visual Studio 2012 
+- Boost 1.60.0 
 
 # Instructions
 ## BWAPI 
@@ -18,6 +18,13 @@
 - Install a python distribution (I recommend Enthought Canopy: https://store.enthought.com/downloads/ because it already comes with easy_install)
 - Open a console with admin privileges and type `easy_install winshell`
 - Go to `c:\software\BWAPI3.7.4` and type `python install.py`. The setup will ask you for the location of Starcraft.exe and copy appropriated files there.
+
+## Visual Studio(s)
+- Install Visual C++ 2008 with Service Pack 1 (dowload link: http://download.microsoft.com/download/E/8/E/E8EEB394-7F42-4963-A2D8-29559B738298/VS2008ExpressWithSP1ENUX1504728.iso). Code won't build without Service Pack 1.
+- Install Visual C++2010 (download link: http://download.microsoft.com/download/1/D/9/1D9A6C0E-FC89-43EE-9658-B9F0E3A76983/vc_web.exe)
+- Install Visual Studio 2012 (download link: https://www.microsoft.com/en-us/download/details.aspx?id=34673)
+
+All three versions of Visual Studio are required. In section "Compiling" you'll see that you need to open the project with VS2012, but use VC++2008 toolset to compile. VC++2010 is what allows VS2012 to use 2008's toolset. This is needed because code does not compile with VS 2012 toolset and does not link in VC++2008 nor VC++2010.
 
 ## Boost
 - Download `boost_1_60_0-msvc-9.0-32.exe` from https://sourceforge.net/projects/boost/files/boost-binaries/1.60.0/boost_1_60_0-msvc-9.0-32.exe/download. This link goes directly to 32 bit, VC++2008 compatible version of Boost and should work. If, for some reason, you need another version, look into: https://sourceforge.net/projects/boost/files/boost-binaries/1.60.0/
