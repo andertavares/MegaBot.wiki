@@ -28,5 +28,13 @@ All three versions of Visual Studio are required. In section "Compiling" you'll 
 
 ## Boost
 - Download `boost_1_60_0-msvc-9.0-32.exe` from https://sourceforge.net/projects/boost/files/boost-binaries/1.60.0/boost_1_60_0-msvc-9.0-32.exe/download. This link goes directly to 32 bit, VC++2008 compatible version of Boost and should work. If, for some reason, you need another version, look into: https://sourceforge.net/projects/boost/files/boost-binaries/1.60.0/
+- Install Boost 1.60.0 to `c:\software\boost` (note that path has no spaces)
+- Rename directory `c:\software\boost_1_60_0\lib32-msvc-9.0` to `C:\software\boost_1_60_0\lib`
 
-
+## Compiling the code
+- Get MegaBot's code (clone the repo' or dowload the .zip)
+- Go to `MEGABOT_DIR/MegaBot/` and open MegaBot.v11.sln (not MegaBot.sln or MegaBot.v10.sln) in Visual Studio 2012.
+- Make sure all projects will be built with VC++2008 (v90) toolset
+- Set the configuration to 'Release'
+- Hit "build" (Project->Build) and wait for some time...
+- At the end, MegaBot.dll is available at MegaBot/Release.
