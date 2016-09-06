@@ -48,8 +48,8 @@ On Windows 7, the procedure is as follows:
 
 ## Compiling the code
 - Get MegaBot's code (clone the repo' or dowload the .zip)
-- Go to `MEGABOT_DIR/MegaBot/` and open MegaBot.v11.sln (not MegaBot.sln or MegaBot.v10.sln) in Visual Studio 2012.
-- If it prompts you about updating project files, select "Don't update"
+- Go to `MEGABOT_DIR/MegaBot/` and open MegaBot.v11.sln (not MegaBot.sln or MegaBot.v10.sln) in Visual Studio 2012. MEGABOT_DIR is where you cloned or unpacked MegaBot's sources.
+- If Visual Studio prompts you about updating project files, select "Don't update"
 - Make sure all projects will be built with VC++2008 (v90) toolset
 - Set the configuration to 'Release'
 - Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
