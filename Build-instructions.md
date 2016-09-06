@@ -39,10 +39,18 @@ You must configure 2 environment variables:
 - `BWAPI_DIR` pointing to where you unpacked BWAPI (if you followed these instructions it will be: `c:\software\BWAPI3.7.4`
 - `BOOST_DIR` pointing to where you installed Boost (if you followed these instructions it will be: `c:\software\boost`
 
+On Windows 7, the procedure is as follows:
+- Open Start menu, right click "Computer" then "Properties"
+- Click "Advanced system configuration"
+- In "Advanced" tab, click "Environment variables"
+- In "System variables" click "New"
+- Set the name and value as indicated (e.g.: name: `BWAPI_DIR` / value: `c:\software\BWAPI3.7.4`)
+
 ## Compiling the code
 - Get MegaBot's code (clone the repo' or dowload the .zip)
 - Go to `MEGABOT_DIR/MegaBot/` and open MegaBot.v11.sln (not MegaBot.sln or MegaBot.v10.sln) in Visual Studio 2012.
+- If it prompts you about updating project files, select "Don't update"
 - Make sure all projects will be built with VC++2008 (v90) toolset
 - Set the configuration to 'Release'
-- Hit "build" (Project->Build) and wait for some time...
+- Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
 - At the end, MegaBot.dll is available at MegaBot/Release.
