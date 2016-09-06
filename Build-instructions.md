@@ -1,7 +1,10 @@
 # Requirements
+Pre-requisites:
 - Windows 7 (these instructions were tested on Win7 64 bits - but might work on posterior versions. Won't work on WinXP because VS2012 cannot be installed there)
 - StarCraft patched to 1.16.1
-- BWAPI 3.7.4 (instalation instructions below)
+
+For the items below, install and configuration instructions are given on this page:
+- BWAPI 3.7.4 
 - Visual C++2008 with SP 1 
 - Visual C++2010 
 - Visual Studio 2012 
@@ -30,6 +33,11 @@ All three versions of Visual Studio are required. In section "Compiling" you'll 
 - Download `boost_1_60_0-msvc-9.0-32.exe` from https://sourceforge.net/projects/boost/files/boost-binaries/1.60.0/boost_1_60_0-msvc-9.0-32.exe/download. This link goes directly to 32 bit, VC++2008 compatible version of Boost and should work. If, for some reason, you need another version, look into: https://sourceforge.net/projects/boost/files/boost-binaries/1.60.0/
 - Install Boost 1.60.0 to `c:\software\boost` (note that path has no spaces)
 - Rename directory `c:\software\boost_1_60_0\lib32-msvc-9.0` to `C:\software\boost_1_60_0\lib`
+
+## Environment Variables
+You must configure 2 environment variables:
+- `BWAPI_DIR` pointing to where you unpacked BWAPI (if you followed these instructions it will be: `c:\software\BWAPI3.7.4`
+- `BOOST_DIR` pointing to where you installed Boost (if you followed these instructions it will be: `c:\software\boost`
 
 ## Compiling the code
 - Get MegaBot's code (clone the repo' or dowload the .zip)
