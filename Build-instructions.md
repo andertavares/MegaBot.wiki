@@ -47,7 +47,7 @@ On Windows 7, the procedure is as follows:
 - Set the name and value as indicated (e.g.: name: `BWAPI_DIR` / value: `c:\software\BWAPI3.7.4`)
 
 ## Compiling the code
-- Get MegaBot's code (clone the repo' or dowload the .zip)
+- Get MegaBot's code (clone the repo or dowload the source at [releases](../releases))
 - Go to `MEGABOT_DIR/MegaBot/` and open MegaBot.v11.sln (not MegaBot.sln or MegaBot.v10.sln) in Visual Studio 2012. MEGABOT_DIR is where you cloned or unpacked MegaBot's sources.
 - If Visual Studio prompts you about updating project files, select "Don't update"
 - Make sure all projects will be built with VC++2008 (v90) toolset
