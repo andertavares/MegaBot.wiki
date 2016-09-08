@@ -22,8 +22,6 @@ c) Our strategies (StarCraft bots) evolve with experience. This makes the normal
 
 Moreover, for the paper, experiments were performed with previously recorded match results, i.e., players selected their strategies (bots) and instead of executing a match, we queried the result from the records. Please find more information about the paper experiment engine [here](https://github.com/h3ct0r/StarcraftNash).
 
-Reference:
-[1] Tavares, Azpúrua, Santos, Chaimowicz. Rock, Paper, StarCraft: Strategy Selection in Real-Time Strategy Games. To appear in: AIIDE 2016.
 
 ## An actual StarCraft player bot
 To address the issues pointed in [the previous section](#strategy-selection-in-starcraft), implement an actual StarCraft-playing bot and participate in AI competitions, we proceeded as follows:
@@ -37,3 +35,6 @@ For (c), we update the value of a strategy against a given opponent with the rul
 V[s, o] <- (1-alpha) * V[s, o] + alpha * result
 
 where V[s, o] is the value of strategy 's' against opponent 'o', alpha (0 <= alpha <= 1) is the learning rate and result is -1 for defeat and +1 for victory. This is the famous Q-learning update rule and it is suitable here because it values recent results more than old ones and copes with noisy samples. Thus, if a previously victorious strategy starts losing against a specific opponent, we are able to detect it quickly and switch to another strategy.
+
+## References
+Tavares, Azpúrua, Santos, Chaimowicz. Rock, Paper, StarCraft: Strategy Selection in Real-Time Strategy Games. To appear in: AIIDE 2016.
