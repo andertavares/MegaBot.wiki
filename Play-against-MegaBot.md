@@ -1,4 +1,4 @@
-You are welcome to play against MegaBot. Please tell us your impressions about it :). You can do that by leaving a comment at [current release commit page](https://github.com/andertavares/MegaBot/commit/7d2113be4cedd13ac97543f6170319983fecf4f0). You must be logged into github to comment.
+You are welcome to play against MegaBot. Please tell us your impressions about it :). You can do that by leaving a comment at [current release commit page](https://github.com/andertavares/MegaBot/commit/7d2113be4cedd13ac97543f6170319983fecf4f0). You must be logged into github to comment. You can also leave a comment at Broodwar AI's [Facebook page](https://www.facebook.com/groups/bwapi).
 
 To set up a match, please follow the instructions below. 
 
