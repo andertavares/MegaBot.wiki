@@ -26,7 +26,7 @@ Reference:
 [1] Tavares, Azpúrua, Santos, Chaimowicz. Rock, Paper, StarCraft: Strategy Selection in Real-Time Strategy Games. To appear in: AIIDE 2016.
 
 ## An actual StarCraft player bot
-To address the issues pointed in (#Strategy selection in StarCraft), implement an actual StarCraft-playing bot and participate in AI competitions, we proceeded as follows:
+To address the issues pointed in [the previous section](#strategy-selection-in-starcraft), implement an actual StarCraft-playing bot and participate in AI competitions, we proceeded as follows:
 
 For (a), we adopted epsilon-greedy as our strategy selection mechanism (in the paper we called it alpha-greedy). Epsilon-greedy consists of choosing a random strategy with probability epsilon and choosing the best known strategy with probability (1-epsilon). Nash Equilibrium does not makes sense if opponent has an unknown set of strategies, and epsilon-greedy can discover a good strategy even in this case (although a clever opponent can exploit epsilon-greedy and make it perform badly).
 
