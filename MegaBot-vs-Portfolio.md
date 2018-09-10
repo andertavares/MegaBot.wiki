@@ -73,8 +73,15 @@ To find the root cause, let's take a look at Table 1 of the paper "[Rock, Paper,
 
 ![Table 1 of Rock, Paper, StarCraft](https://user-images.githubusercontent.com/5452322/45317643-f9367500-b510-11e8-9cd3-e591699840d3.png)
 
+Xelnaga defeats Skynet with learning disabled. In StarCraft AI tournaments, such as AIIDE 2016, however, **learning is enabled**.
+By checking MegaBot's output folder, we verified that Skynet was not generating its output files and therefore was not learning when MegaBot selected it. 
 
-Skynet-standalone consistently defeats Xelnaga after a learning phase. With learning disabled, Xelnaga defeats sk. Under MegaBot, Skynet was not generating its output files and therefore was not learning. 
+MegaBot is a monolithic project that integrates its meta-reasoning module and the three sub-bots code in a single project. Skynet has an additional 'Competition' compile mode, which was probably not activated when we ported its code into MegaBot. Probably, it generates the output files respecting the tournament rules in this mode. Other possible causes might be errors we introduced when resolving naming conflicts among the different bots that are part of MegaBot's portfolio.
 
+Our new project, [MetaBot](https://github.com/andertavares/MegaBot), uses the sub-bots' DLLs instead of integrating their code and compiling a monolithic bot. Under MetaBot, Skynet's learning capabilities work well. We then ran a new tournament between MetaBot and its portfolio members (which are the same as MegaBot: Skynet, Xelnaga, and NUSBot), with the following results:
 
+![meta](https://user-images.githubusercontent.com/5452322/45318192-8a5a1b80-b512-11e8-8f72-2d1d2b9781af.png)
 
+Now MetaBot (whose meta-reasoning is exactly the same as MegaBot) defeats Xelnaga, as expected. It wins fewer matches against Xelnaga than Skynet-standalone. This is understandable because MetaBot also selects its other bots and it takes some time to figure out that Skynet becomes a good choice against Xelnaga.
+
+From now on, we'll be using MetaBot in StarCraft AI tournaments. Its meta-reasoning is exactly the same as MegaBot, with the advantage of using the sub-bots DLL rather than integrating everything into a monolithic project.
