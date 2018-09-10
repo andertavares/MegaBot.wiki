@@ -36,7 +36,45 @@ NUSBot    	60	1	49	1	9	6
 TOTAL		540	189	291	51	9	64
 ```
 
-Overall, MegaBot selected Xelnaga more than Skynet against Xelnaga. We divided the tournament in three parts of 180 rounds each, to see how the selection policy evolved along the tournament. 
+Overall, MegaBot selected Xelnaga more than Skynet against Xelnaga. We divided the tournament in three parts of 180 rounds each, to see how the selection policy evolved along the tournament, as shown below:
+
+```
+--- Round: 1 to 180 ---
+Opponent:  Xelnaga
+Sub-bot		times	wins	loss	disq.	not st.	timeouts
+Xelnaga   	133	61	64	8	0	20
+Skynet    	30	8	20	2	0	3
+NUSBot    	17	0	14	0	3	2
+TOTAL		180	69	98	10	3	25
+
+--- Round: 181 to 360 ---
+Opponent:  Xelnaga
+Sub-bot		times	wins	loss	disq.	not st.	timeouts
+Xelnaga   	125	48	63	14	0	21
+Skynet    	34	9	23	2	0	2
+NUSBot    	21	0	17	1	3	3
+TOTAL		180	57	103	17	3	26
+
+--- Round: 361 to 540 ---
+Opponent:  Xelnaga
+Sub-bot		times	wins	loss	disq.	not st.	timeouts
+Skynet    	158	62	72	24	0	12
+NUSBot    	22	1	18	0	3	1
+TOTAL		180	63	90	24	3	13
+```
+
+Now, we can see that in the final part of the tournament, MegaBot selects Skynet more than anything else against Xelnaga. What is happening then, as Skynet consistently wins against Xelnaga when it is a standalone bot outside MegaBot?
+
+# Root cause and solution
+
+On the previous sections, we saw that MegaBot was not defeating Xelnaga, even though it was selecting Skynet and Skynet as a standalone bot outside MegaBot consistently defeats Xelnaga.
+
+To find the root cause, let's take a look at Table 1 of the paper "[Rock, Paper, StarCraft: Strategy Selection in Real-Time Strategy Games](http://aaai.org/ocs/index.php/AIIDE/AIIDE16/paper/view/13998)". The Table shows the results of a StarCraft tournament among bots **with learning disabled**:
+
+![Table 1 of Rock, Paper, StarCraft](https://user-images.githubusercontent.com/5452322/45317643-f9367500-b510-11e8-9cd3-e591699840d3.png)
+
+
+Skynet-standalone consistently defeats Xelnaga after a learning phase. With learning disabled, Xelnaga defeats sk. Under MegaBot, Skynet was not generating its output files and therefore was not learning. 
 
 
 
