@@ -25,7 +25,7 @@ Our longer tournament had 540 rounds. The image below shows the overall win rate
 
 Again, MegaBot is unable to defeat Xelnaga directly. We then analyzed MegaBot's logs, to check whether MegaBot was selecting Skynet or something else against Xelnaga in each part of the tournament.
 
-The Table below shows the number of times each choice was selected against Xelnaga, plus the number of wins, losses, disqualifications (due to crash or delays), matches not started (when the bot takes too long to connect to respond to the match beginning) and timeouts (when the match takes too long). The counts of wins and losses are not exact because MegaBot has no way of determining whether it has won or lost on a timeout (the tournament manager handles this). 
+The Table below shows the number of times each choice was selected against Xelnaga, plus the number of wins, losses, disqualifications (due to crash or delays), matches not started (when the bot takes too long to connect to respond to the match beginning) and timeouts (when the match takes too long). The counts of wins and losses are not exact because matches not started are handled differently by the tournament manager and MegaBot's log module. 
 
 ```
 Opponent:  Xelnaga
