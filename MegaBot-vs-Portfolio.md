@@ -36,7 +36,7 @@ NUSBot    	60	1	49	1	9	6
 TOTAL		540	189	291	51	9	64
 ```
 
-Overall, MegaBot selected Xelnaga more than Skynet against Xelnaga. We divided the tournament in three parts of 180 rounds each, to see how the selection policy evolved along the tournament, as shown below:
+Overall, against Xelnaga, MegaBot preferred Xelnaga over Skynet. We divided the tournament in three parts of 180 rounds each, to see how the selection policy evolved along the tournament, as shown below:
 
 ```
 --- Round: 1 to 180 ---
